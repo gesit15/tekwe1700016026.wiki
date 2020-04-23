@@ -5,7 +5,7 @@
 ![image](https://user-images.githubusercontent.com/62542630/80102462-f2049380-859c-11ea-8329-6f219ce325c4.png)
 
 3. setelah selesai maka aka nada folder baru bernama buku-alamat. Masuk kedalam folder dengan cmd
-Caranya cd buku-alamat setelah itu masuk ke server dengan cara ng serve seperti gambar berikut
+Caranya cd buku-alamat setelah itu masuk ke server dengan cara ng serve seperti gambar berikut.
 ![image](https://user-images.githubusercontent.com/62542630/80102532-12345280-859d-11ea-93da-1146842012a0.png)
 
 4. setelah Compiled successfully. Buka browser lalu masuk localhost:4200. 
@@ -23,6 +23,7 @@ Caranya cd buku-alamat setelah itu masuk ke server dengan cara ng serve seperti 
 6. selanjutnya Memasang Template, pada kesempatan ini kita dapat menggabungkan sistem Angular dengan beberapa framework user interface seperti Material Desain, Bootstrap, Uikit, maupun Onsen.
 Cara memasangnya dengan perintah 
 ![image](https://user-images.githubusercontent.com/62542630/80102753-6e977200-859d-11ea-8137-f57eb4ab9434.png)
+
 Pastikan terminal sudah masuk ke folder project Angular yang sebelumnya sudah dibuat. Jika server sebelumnya masih berjalan, tekan Ctrl+C untuk menghentikan server Angular yang berjalan.
 
 7. Lalu akan muncul pilihan tema dan pilihlah sesuai selera kemudian klik enter > pilih Yes > kemudian pilih Yes lagi
