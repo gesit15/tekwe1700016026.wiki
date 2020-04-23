@@ -6,6 +6,7 @@
 
 3. setelah selesai maka aka nada folder baru bernama buku-alamat. Masuk kedalam folder dengan cmd
 Caranya cd buku-alamat setelah itu masuk ke server dengan cara ng serve seperti gambar berikut.
+
 ![image](https://user-images.githubusercontent.com/62542630/80102532-12345280-859d-11ea-93da-1146842012a0.png)
 
 4. setelah Compiled successfully. Buka browser lalu masuk localhost:4200. 
